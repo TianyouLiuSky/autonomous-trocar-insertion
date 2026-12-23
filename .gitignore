@@ -4,3 +4,12 @@
 /camera-calibration/**/data/
 /camera-calibration/**/validation/
 /camera-calibration/**/ouput/
+# 2026-12-24: stop tracking large historical calibration/media data; kept in git history
+camera-calibration/**/data/
+camera-calibration/**/validation/
+camera-calibration/**/output/
+camera-calibration/stereo_camera_test/images/
+(deprecated) camera-calibration/
+photos/
+live_segmentation/runs/
+eye-eye-calibration/data/
